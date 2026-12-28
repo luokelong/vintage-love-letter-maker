@@ -1,0 +1,8 @@
+{
+  "name": "Vintage Love Letter Maker",
+  "description": "Create and customize printable 100% vector vintage love letters with personal greetings, messages, closings, corner emblems, optional handwriting lines, and curated print themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
